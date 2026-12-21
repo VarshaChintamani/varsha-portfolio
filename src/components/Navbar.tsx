@@ -7,14 +7,11 @@ type NavbarProps = {
   onToggleTheme: () => void;
 };
 
-
 const navLinks = [
   { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
+  { label: "Expertise", href: "#skills" },
   { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
-  { label: "Education", href: "#education" },
-  { label: "AI Journey", href: "#ai-journey" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -24,23 +21,23 @@ export default function Navbar({ theme, onToggleTheme }: NavbarProps) {
   const closeMenu = () => setMenuOpen(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-[var(--border)] bg-[var(--background)]/90 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-[var(--border)] bg-[var(--background)]/90 backdrop-blur-xl">
       <nav className="container-width flex h-[76px] items-center justify-between">
         <a
           href="#home"
           onClick={closeMenu}
-          className="text-2xl font-bold tracking-[-0.08em]"
           aria-label="Varsha Chintamani home"
+          className="text-2xl font-bold tracking-[-0.08em]"
         >
           VC<span className="text-[var(--accent)]">.</span>
         </a>
 
-        <div className="hidden items-center gap-7 md:flex">
+        <div className="hidden items-center gap-8 md:flex">
           {navLinks.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="text-sm text-[var(--muted)] transition-colors hover:text-[var(--foreground)]"
+              className="text-[13px] font-medium text-[var(--muted)] transition-colors hover:text-[var(--accent)]"
             >
               {link.label}
             </a>
@@ -74,7 +71,7 @@ export default function Navbar({ theme, onToggleTheme }: NavbarProps) {
                 key={link.href}
                 href={link.href}
                 onClick={closeMenu}
-                className="py-1 text-sm text-[var(--muted)] hover:text-[var(--foreground)]"
+                className="py-1 text-sm text-[var(--muted)] hover:text-[var(--accent)]"
               >
                 {link.label}
               </a>

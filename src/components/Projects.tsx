@@ -1,66 +1,80 @@
 
-import { ArrowUpRight, Database, FileSearch, Factory, BrainCircuit } from "lucide-react";
+import {
+  ArrowUpRight,
+  Database,
+  FileSearch,
+  Factory,
+  BrainCircuit,
+} from "lucide-react";
 
 const projects = [
   {
     number: "01",
-    name: "Smart Factory",
-    category: "Manufacturing · Full-Stack",
+    name: "SmartFactory",
+    category: "Full-Stack · Manufacturing",
+    status: "Personal project",
     description:
-      "A manufacturing and predictive maintenance platform that brings factory, machine and maintenance information into one dashboard.",
+      "A manufacturing operations dashboard for monitoring factories, production lines and machine health, with maintenance visibility across operations.",
     highlights: [
-      "Factory and machine monitoring",
-      "Maintenance tracking",
-      "Operational dashboard",
+      "Factory, production line and machine monitoring",
+      "Operational status and maintenance tracking",
+      "React dashboard integrated with backend APIs",
     ],
     technologies: ["React", "TypeScript", "Node.js", "Express", "PostgreSQL"],
     icon: Factory,
     featured: true,
+    github: "https://github.com/VarshaChintamani",
   },
   {
     number: "02",
-    name: "AI Document Q&A Assistant",
-    category: "Generative AI · RAG",
+    name: "Invoice OCR Tracker",
+    category: "Full-Stack · OCR",
+    status: "Personal project",
     description:
-      "A document question-answering application that lets users upload PDF files and ask questions based on their content.",
+      "An invoice management application that uses OCR to extract invoice information and stores structured data for tracking.",
     highlights: [
-      "PDF text extraction",
-      "Document chunking and retrieval",
-      "AI-generated answers",
+      "Invoice image upload and processing",
+      "OCR-based information extraction",
+      "PostgreSQL database integration",
     ],
-    technologies: ["Python", "FastAPI", "React", "Gemini", "RAG"],
-    icon: FileSearch,
+    technologies: ["React", "TypeScript", "Express", "PostgreSQL", "Tesseract.js"],
+    icon: Database,
     featured: true,
+    github: "https://github.com/VarshaChintamani",
   },
   {
     number: "03",
+    name: "FinDoc AI",
+    category: "AI Engineering · RAG",
+    status: "In progress",
+    description:
+      "An AI-powered financial document assistant exploring document ingestion, retrieval-augmented generation and contextual question answering.",
+    highlights: [
+      "Document ingestion and processing",
+      "Retrieval-based context generation",
+      "LLM-powered question answering",
+    ],
+    technologies: ["Python", "FastAPI", "RAG", "LLMs"],
+    icon: FileSearch,
+    featured: true,
+    github: "https://github.com/VarshaChintamani",
+  },
+  {
+    number: "04",
     name: "Employee Attrition Predictor",
     category: "Machine Learning",
+    status: "Personal project",
     description:
-      "A machine learning application that estimates employee attrition risk using employee-related data and classification models.",
+      "A machine learning application that predicts employee attrition risk using classification models and a web-based interface.",
     highlights: [
-      "Logistic Regression",
-      "Random Forest",
-      "Prediction API and React interface",
+      "Logistic Regression classification",
+      "Random Forest model exploration",
+      "FastAPI prediction endpoint and React interface",
     ],
     technologies: ["Python", "Scikit-learn", "FastAPI", "React"],
     icon: BrainCircuit,
     featured: false,
-  },
-  {
-    number: "04",
-    name: "Invoice Tracker",
-    category: "Business Application · Full-Stack",
-    description:
-      "An invoice management application with OCR-based data extraction and database integration.",
-    highlights: [
-      "Invoice data extraction",
-      "Payment information tracking",
-      "PostgreSQL data storage",
-    ],
-    technologies: ["Node.js", "OCR", "PostgreSQL", "Neon"],
-    icon: Database,
-    featured: false,
+    github: "https://github.com/VarshaChintamani",
   },
 ];
 
@@ -71,16 +85,16 @@ export default function Projects() {
       className="section-spacing border-t border-[var(--border)]"
     >
       <div className="container-width">
-        <p className="eyebrow">Selected work</p>
+        <p className="eyebrow">Selected work / 2026</p>
 
         <div className="mt-5 flex flex-col justify-between gap-5 md:flex-row md:items-end">
           <h2 className="section-heading max-w-2xl">
-            Projects that bring ideas to life.
+            Building applications beyond the interface.
           </h2>
 
           <p className="max-w-sm text-sm leading-7 text-[var(--muted)]">
-            A selection of applications I've built and explored across
-            full-stack development, business workflows and AI.
+            Selected work across full-stack engineering, business applications
+            and applied AI.
           </p>
         </div>
 
@@ -96,14 +110,21 @@ export default function Projects() {
                 }`}
               >
                 <div className="flex items-start justify-between">
-                  <span className="eyebrow">{project.number} / Project</span>
+                  <span className="eyebrow">
+                    {project.number} / Project
+                  </span>
                   <Icon size={27} className="text-[var(--accent)]" />
                 </div>
 
                 <div className="mt-9">
-                  <p className="text-xs font-medium uppercase tracking-wider text-[var(--accent)]">
-                    {project.category}
-                  </p>
+                  <div className="flex flex-wrap items-center gap-3">
+                    <p className="text-xs font-medium uppercase tracking-wider text-[var(--accent)]">
+                      {project.category}
+                    </p>
+                    <span className="text-xs text-[var(--muted)]">
+                      {project.status}
+                    </span>
+                  </div>
 
                   <h3 className="mt-3 text-2xl font-semibold tracking-tight md:text-3xl">
                     {project.name}
@@ -116,51 +137,47 @@ export default function Projects() {
 
                 <div className="mt-6">
                   <p className="text-xs font-semibold uppercase tracking-wider text-[var(--muted)]">
-                    Key features
+                    Engineering highlights
                   </p>
 
                   <ul className="mt-3 space-y-2">
                     {project.highlights.map((highlight) => (
                       <li
                         key={highlight}
-                        className="flex items-center gap-2 text-sm text-[var(--muted)]"
+                        className="flex items-start gap-2 text-sm text-[var(--muted)]"
                       >
-                        <span className="h-1.5 w-1.5 rounded-full bg-[var(--accent)]" />
+                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--accent)]" />
                         {highlight}
                       </li>
                     ))}
                   </ul>
                 </div>
 
-                <div className="mt-auto flex flex-wrap gap-2 pt-7">
-                  {project.technologies.map((technology) => (
-                    <span
-                      key={technology}
-                      className="rounded-full border border-[var(--border)] px-3 py-1.5 text-xs text-[var(--muted)]"
-                    >
-                      {technology}
-                    </span>
-                  ))}
+                <div className="mt-auto pt-7">
+                  <div className="flex flex-wrap gap-2">
+                    {project.technologies.map((technology) => (
+                      <span
+                        key={technology}
+                        className="rounded-full border border-[var(--border)] px-3 py-1.5 text-xs text-[var(--muted)]"
+                      >
+                        {technology}
+                      </span>
+                    ))}
+                  </div>
+
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[var(--accent)] hover:opacity-75"
+                  >
+                    View source code
+                    <ArrowUpRight size={16} />
+                  </a>
                 </div>
               </article>
             );
           })}
-        </div>
-
-        <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-[var(--border)] pt-6">
-          <p className="text-sm text-[var(--muted)]">
-            More code and experiments on GitHub.
-          </p>
-
-          <a
-            href="https://github.com/VarshaChintamani"
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--accent)] hover:opacity-75"
-          >
-            Visit GitHub
-            <ArrowUpRight size={16} />
-          </a>
         </div>
       </div>
     </section>

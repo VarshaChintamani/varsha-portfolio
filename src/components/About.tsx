@@ -1,56 +1,68 @@
 
-import { ArrowUpRight, Blocks, Database, Layers3, Users } from "lucide-react";
+import {
+  ArrowUpRight,
+  Blocks,
+  Database,
+  Layers3,
+  Users,
+} from "lucide-react";
 
 const highlights = [
   {
     icon: Blocks,
-    title: "Frontend Development",
+    title: "Thoughtful Frontend Engineering",
     description:
-      "Building responsive interfaces and reusable components with React and TypeScript.",
+      "Creating maintainable interfaces with React, TypeScript and reusable component architecture.",
   },
   {
     icon: Layers3,
-    title: "Full-Stack Applications",
+    title: "End-to-End Development",
     description:
-      "Working across frontend and backend using Node.js, Express and modern web technologies.",
+      "Connecting user experiences with backend services, APIs and application logic.",
   },
   {
     icon: Database,
-    title: "Database Integration",
+    title: "Data-Driven Applications",
     description:
-      "Working with relational databases including PostgreSQL and MySQL.",
+      "Building applications that work with structured data using PostgreSQL and MySQL.",
   },
   {
     icon: Users,
-    title: "Collaboration",
+    title: "Collaborative Problem Solving",
     description:
-      "Working with teams to understand requirements, integrate APIs and deliver maintainable solutions.",
+      "Understanding business requirements and working with teams to deliver practical solutions.",
   },
 ];
 
 export default function About() {
   return (
-    <section id="about" className="section-spacing border-t border-[var(--border)]">
+    <section
+      id="about"
+      className="section-spacing border-t border-[var(--border)]"
+    >
       <div className="container-width">
-        <p className="eyebrow">A little about me</p>
+        <p className="eyebrow">Beyond the code / 04</p>
 
         <div className="mt-5 grid gap-10 md:grid-cols-[1.1fr_0.9fr] md:gap-16">
           <div>
             <h2 className="section-heading max-w-xl">
-              I enjoy turning ideas into useful digital products.
+              Curious by nature. Focused on building useful software.
             </h2>
 
             <p className="mt-7 max-w-xl text-base leading-8 text-[var(--muted)]">
-              I'm a developer who enjoys working across the web development
-              stack — from creating intuitive user interfaces to connecting
-              APIs and working with databases.
+              I enjoy solving practical problems through software.
+              My work spans frontend engineering, backend integration
+              and database-driven applications, with an emphasis on
+              building interfaces that are reliable, maintainable
+              and easy to use.
             </p>
 
             <p className="mt-4 max-w-xl text-base leading-8 text-[var(--muted)]">
-              My experience includes building enterprise applications,
-              reusable components, data-driven interfaces and solutions
-              that support real business workflows. I'm also exploring
-              Generative AI and Agentic AI to expand what I can build.
+              Alongside application development, I'm expanding my
+              knowledge of Generative AI, Large Language Models
+              and Agentic AI. I enjoy applying what I learn through
+              hands-on projects and exploring new ways to build
+              useful software.
             </p>
 
             <a
