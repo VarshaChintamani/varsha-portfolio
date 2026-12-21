@@ -1,20 +1,27 @@
 
-
 const experiences = [
   {
     period: "2025 — Present",
     company: "Blue Spire Inc",
     role: "Full Stack Developer",
-    project: "Human Resource Management System (HRMS)",
+    project: "Enterprise Human Resource Management System",
     description:
-      "Contributing to an HRMS application supporting employee operations, including employee management, attendance, leave, payroll and performance.",
+      "Contributing to an enterprise HRMS platform that supports employee lifecycle and organizational workflows across multiple modules.",
     contributions: [
-      "Developing responsive interfaces and reusable React components.",
-      "Integrating REST APIs and managing application state with Redux.",
-      "Implementing form handling and validation using React Hook Form.",
-      "Collaborating with backend developers to deliver application features.",
+      "Developing React and TypeScript interfaces for employee management, attendance, leave, payroll, performance and reimbursement workflows.",
+      "Building reusable components and managing application state using Redux and Material UI.",
+      "Implementing form workflows, validations and data handling with React Hook Form.",
+      "Improving rendering performance for data-heavy interfaces containing 500+ rows through React.memo and component memoization.",
+      "Working with REST APIs and implementing role-based access and multi-tenant application workflows.",
     ],
-    technologies: ["React", "TypeScript", "Redux", "Material UI", "REST APIs"],
+    technologies: [
+      "React",
+      "TypeScript",
+      "Redux",
+      "Material UI",
+      "React Hook Form",
+      "REST APIs",
+    ],
   },
   {
     period: "2023 — 2025",
@@ -22,14 +29,21 @@ const experiences = [
     role: "Frontend Developer",
     project: "FlowOne — B2B Accounts Receivable, Credit & Inventory Platform",
     description:
-      "Worked on a business platform designed to support financial and operational workflows through data-driven interfaces.",
+      "Contributed to a business application supporting accounts receivable, credit management and inventory-related workflows through data-driven interfaces.",
     contributions: [
-      "Building reusable UI components using React and TypeScript.",
-      "Integrating REST APIs and managing application data with Redux.",
-      "Developing responsive screens for business workflows.",
-      "Improving frontend performance and maintaining existing features.",
+      "Developed reusable frontend components using React and TypeScript.",
+      "Integrated REST APIs and managed application data using Redux.",
+      "Built responsive interfaces for financial and operational business workflows.",
+      "Maintained existing application features and improved frontend usability and performance.",
+      "Collaborated with team members to implement and deliver application requirements.",
     ],
-    technologies: ["React", "TypeScript", "Redux", "Material UI", "REST APIs"],
+    technologies: [
+      "React",
+      "TypeScript",
+      "Redux",
+      "Material UI",
+      "REST APIs",
+    ],
   },
 ];
 
@@ -40,11 +54,19 @@ export default function Experience() {
       className="section-spacing border-t border-[var(--border)]"
     >
       <div className="container-width">
-        <p className="eyebrow">Professional journey</p>
+        <p className="eyebrow">Professional experience / 02</p>
 
-        <h2 className="section-heading mt-5 max-w-2xl">
-          Experience built through real-world applications.
-        </h2>
+        <div className="mt-5 flex flex-col justify-between gap-5 md:flex-row md:items-end">
+          <h2 className="section-heading max-w-2xl">
+            Engineering solutions for real business workflows.
+          </h2>
+
+          <p className="max-w-sm text-sm leading-7 text-[var(--muted)]">
+            Professional experience building and maintaining enterprise
+            applications, with a focus on frontend engineering and full-stack
+            collaboration.
+          </p>
+        </div>
 
         <div className="mt-14">
           {experiences.map((experience, index) => (
@@ -58,7 +80,7 @@ export default function Experience() {
                 <p className="text-sm font-semibold text-[var(--accent)]">
                   {experience.period}
                 </p>
-                <p className="mt-3 text-sm text-[var(--muted)]">
+                <p className="mt-3 text-sm font-medium">
                   {experience.company}
                 </p>
               </div>
@@ -76,27 +98,39 @@ export default function Experience() {
                   {experience.description}
                 </p>
 
-                <ul className="mt-5 space-y-3">
-                  {experience.contributions.map((item) => (
-                    <li
-                      key={item}
-                      className="flex gap-3 text-sm leading-6 text-[var(--muted)]"
-                    >
-                      <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--accent)]" />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
+                <div className="mt-7">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-[var(--muted)]">
+                    Key contributions
+                  </p>
 
-                <div className="mt-6 flex flex-wrap gap-2">
-                  {experience.technologies.map((technology) => (
-                    <span
-                      key={technology}
-                      className="rounded-full bg-[var(--accent-soft)] px-3 py-1.5 text-xs font-medium text-[var(--accent)]"
-                    >
-                      {technology}
-                    </span>
-                  ))}
+                  <ul className="mt-4 space-y-3">
+                    {experience.contributions.map((item) => (
+                      <li
+                        key={item}
+                        className="flex gap-3 text-sm leading-7 text-[var(--muted)]"
+                      >
+                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--accent)]" />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div className="mt-7">
+                  <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-[var(--muted)]">
+                    Technologies
+                  </p>
+
+                  <div className="flex flex-wrap gap-2">
+                    {experience.technologies.map((technology) => (
+                      <span
+                        key={technology}
+                        className="rounded-full border border-[var(--border)] px-3 py-1.5 text-xs text-[var(--muted)]"
+                      >
+                        {technology}
+                      </span>
+                    ))}
+                  </div>
                 </div>
               </div>
             </article>

@@ -9,25 +9,26 @@ export default function Contact() {
       className="section-spacing border-t border-[var(--border)]"
     >
       <div className="container-width">
-        <p className="eyebrow">Get in touch</p>
+        <p className="eyebrow">Get in touch / 07</p>
 
         <div className="mt-5 grid gap-10 md:grid-cols-[1.2fr_0.8fr] md:items-end">
           <div>
             <h2 className="section-heading max-w-2xl">
-              Have an interesting project in mind? Let's connect.
+              Let's build something meaningful together.
             </h2>
 
             <p className="mt-6 max-w-xl text-base leading-8 text-[var(--muted)]">
-              I'm always interested in connecting with people,
-              exploring opportunities and discussing ideas around
-              web development and technology.
+              I'm open to Full-Stack Developer and React Developer
+              opportunities. If you're hiring or would like to discuss
+              a project, feel free to reach out.
             </p>
 
             <a
               href="mailto:varsha.chintamani11@gmail.com"
-className="primary-button mt-8 rounded-full px-6 py-4 text-sm font-medium"            >
+              className="primary-button mt-8 rounded-full px-6 py-4 text-sm font-medium"
+            >
               <Mail size={17} />
-              Say hello
+              Contact me
               <ArrowUpRight size={16} />
             </a>
           </div>
@@ -39,7 +40,9 @@ className="primary-button mt-8 rounded-full px-6 py-4 text-sm font-medium"      
               href="mailto:varsha.chintamani11@gmail.com"
               className="mt-5 flex items-center justify-between gap-3 border-b border-[var(--border)] py-4 text-sm transition hover:text-[var(--accent)]"
             >
-              <span className="break-all">varsha.chintamani11@gmail.com</span>
+              <span className="break-all">
+                varsha.chintamani11@gmail.com
+              </span>
               <ArrowUpRight size={17} className="shrink-0" />
             </a>
 

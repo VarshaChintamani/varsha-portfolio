@@ -3,9 +3,9 @@ import {
   Code2,
   Database,
   GitBranch,
-  Layers3,
   Monitor,
   Server,
+  BrainCircuit,
 } from "lucide-react";
 
 const coreTechnologies = [
@@ -19,13 +19,13 @@ const coreTechnologies = [
 
 const skillCategories = [
   {
-    title: "Frontend",
-    subtitle: "Interfaces & user experience",
+    title: "Frontend Engineering",
+    subtitle: "Building responsive web interfaces",
     icon: Monitor,
     skills: [
       "React.js",
-      "JavaScript",
       "TypeScript",
+      "JavaScript",
       "HTML5",
       "CSS3",
       "Tailwind CSS",
@@ -35,22 +35,38 @@ const skillCategories = [
     ],
   },
   {
-    title: "Backend",
-    subtitle: "Server-side development",
+    title: "Backend Development",
+    subtitle: "APIs and server-side applications",
     icon: Server,
-    skills: ["Node.js", "Express.js", "REST APIs", "Axios"],
+    skills: [
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "Axios",
+    ],
   },
   {
     title: "Databases",
-    subtitle: "Data storage & management",
+    subtitle: "Relational data and persistence",
     icon: Database,
-    skills: ["PostgreSQL", "MySQL", "Neon PostgreSQL", "pgAdmin"],
+    skills: [
+      "PostgreSQL",
+      "MySQL",
+      "Neon PostgreSQL",
+    ],
   },
   {
-    title: "Full-Stack",
-    subtitle: "Application architectures",
-    icon: Layers3,
-    skills: ["MERN Stack", "PERN Stack"],
+    title: "AI Engineering",
+    subtitle: "Exploring LLM-powered applications",
+    icon: BrainCircuit,
+    skills: [
+      "Python",
+      "FastAPI",
+      "LLMs",
+      "Retrieval-Augmented Generation",
+      "ChromaDB",
+      "Hugging Face",
+    ],
   },
 ];
 
@@ -62,20 +78,19 @@ export default function Skills() {
     >
       <div className="container-width">
         <div className="max-w-2xl">
-          <p className="eyebrow">Technical toolkit</p>
+          <p className="eyebrow">Technical expertise / 03</p>
 
           <h2 className="section-heading mt-5">
-            The technologies behind what I build.
+            Engineering across the stack.
           </h2>
 
           <p className="mt-5 text-base leading-8 text-[var(--muted)]">
-            My development toolkit spans frontend engineering,
-            backend development and relational databases.
-            I use these technologies to build complete web applications.
+            My technical foundation spans frontend engineering,
+            backend development and relational databases, with
+            additional experience exploring AI-powered applications.
           </p>
         </div>
 
-        {/* Core technologies */}
         <div className="bento-card mt-12 overflow-hidden p-6 md:p-9">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
@@ -103,7 +118,6 @@ export default function Skills() {
           </div>
         </div>
 
-        {/* Technology categories */}
         <div className="mt-4 grid gap-4 sm:grid-cols-2">
           {skillCategories.map((category, index) => {
             const Icon = category.icon;
@@ -141,7 +155,6 @@ export default function Skills() {
           })}
         </div>
 
-        {/* Tools */}
         <div className="bento-card mt-4 flex flex-col gap-5 p-6 md:flex-row md:items-center md:justify-between md:p-7">
           <div className="flex items-center gap-3">
             <GitBranch size={25} className="text-[var(--accent)]" />

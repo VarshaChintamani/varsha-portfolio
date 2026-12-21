@@ -4,7 +4,7 @@ const education = [
     degree: "M.Tech — Software Engineering",
     institution: "BITS Pilani, Hyderabad",
     period: "2024 — Present",
-    note: "Work Integrated Learning Programme",
+    note: "Work Integrated Learning Programme · Pursuing",
   },
   {
     degree: "B.E. — Electrical & Electronics Engineering",
@@ -18,12 +18,6 @@ const education = [
     period: "2016 — 2018",
     note: "",
   },
-  {
-    degree: "Secondary School",
-    institution: "KPCL RTPS D.A.V Public School, Raichur",
-    period: "2015 — 2016",
-    note: "",
-  },
 ];
 
 export default function Education() {
@@ -33,26 +27,24 @@ export default function Education() {
       className="section-spacing border-t border-[var(--border)]"
     >
       <div className="container-width">
-        <p className="eyebrow">Education</p>
+        <p className="eyebrow">Academic background / 05</p>
 
         <div className="mt-5 grid gap-10 md:grid-cols-[0.8fr_1.2fr] md:gap-16">
           <div>
             <h2 className="section-heading">
-              Learning is a continuous journey.
+              A foundation in engineering. A focus on software.
             </h2>
 
             <p className="mt-5 max-w-sm text-sm leading-7 text-[var(--muted)]">
-              My academic background combines engineering fundamentals
-              with ongoing learning in software engineering.
+              My academic journey began with electrical engineering
+              and continues through postgraduate studies in software
+              engineering.
             </p>
           </div>
 
           <div className="divide-y divide-[var(--border)] border-y border-[var(--border)]">
             {education.map((item) => (
-              <article
-                key={item.degree}
-                className="py-6"
-              >
+              <article key={item.degree} className="py-6">
                 <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-start">
                   <h3 className="text-base font-semibold">
                     {item.degree}
@@ -68,7 +60,7 @@ export default function Education() {
                 </p>
 
                 {item.note && (
-                  <p className="mt-1 text-xs text-[var(--muted)]">
+                  <p className="mt-2 text-xs text-[var(--muted)]">
                     {item.note}
                   </p>
                 )}

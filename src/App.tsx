@@ -14,13 +14,23 @@ import Footer from "./components/Footer";
 
 function App() {
   const [theme, setTheme] = useState<"light" | "dark">(() => {
-    const savedTheme = localStorage.getItem("portfolio-theme");
-    return savedTheme === "dark" ? "dark" : "light";
+    try {
+      return localStorage.getItem("portfolio-theme") === "light"
+        ? "light"
+        : "dark";
+    } catch {
+      return "dark";
+    }
   });
 
   useEffect(() => {
     document.documentElement.classList.toggle("dark", theme === "dark");
-    localStorage.setItem("portfolio-theme", theme);
+
+    try {
+      localStorage.setItem("portfolio-theme", theme);
+    } catch {
+      // Theme still works for the current session.
+    }
   }, [theme]);
 
   const toggleTheme = () => {
